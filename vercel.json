@@ -1,0 +1,88 @@
+{
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/blog",
+      "destination": "/blog/index.html"
+    },
+    {
+      "source": "/pokemon-cards",
+      "destination": "/pokemon-cards/index.html"
+    },
+    {
+      "source": "/sports-cards",
+      "destination": "/sports-cards/index.html"
+    },
+    {
+      "source": "/one-piece-cards",
+      "destination": "/one-piece-cards/index.html"
+    },
+    {
+      "source": "/sell-your-cards",
+      "destination": "/sell-your-cards/index.html"
+    },
+    {
+      "source": "/blog/why-are-pokemon-cards-expensive",
+      "destination": "/blog/why-are-pokemon-cards-expensive/index.html"
+    },
+    {
+      "source": "/blog/how-to-trade-cards-safely",
+      "destination": "/blog/how-to-trade-cards-safely/index.html"
+    },
+    {
+      "source": "/blog/best-pokemon-cards-for-binders",
+      "destination": "/blog/best-pokemon-cards-for-binders/index.html"
+    },
+    {
+      "source": "/blog/sports-card-buying-guide",
+      "destination": "/blog/sports-card-buying-guide/index.html"
+    },
+    {
+      "source": "/blog/how-to-organize-card-binders",
+      "destination": "/blog/how-to-organize-card-binders/index.html"
+    },
+    {
+      "source": "/blog/pokemon-pull-rate-examples",
+      "destination": "/blog/pokemon-pull-rate-examples/index.html"
+    },
+    {
+      "source": "/blog/one-piece-deck-building-example",
+      "destination": "/blog/one-piece-deck-building-example/index.html"
+    },
+    {
+      "source": "/blog/inspect-card-centering",
+      "destination": "/blog/inspect-card-centering/index.html"
+    },
+    {
+      "source": "/blog/one-piece-decks-versus-singles",
+      "destination": "/blog/one-piece-decks-versus-singles/index.html"
+    },
+    {
+      "source": "/blog/new-collector-buying-guide-trading-cards",
+      "destination": "/blog/new-collector-buying-guide-trading-cards/index.html"
+    }
+  ]
+}

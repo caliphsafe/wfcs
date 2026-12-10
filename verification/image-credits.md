@@ -1,0 +1,12 @@
+# Image credits and usage notes
+
+The original shop photography and logo are retained from the client website snapshot. Underlying product artwork and photographer reuse rights have not been independently cleared. No uncertain standalone card cutouts are used. No generated replacement photographs were used.
+
+- `assets/aerial-view-acushnet-and-new-bedford-mass-upper-new-bedford-harbor-5201417-51972500.jpg` — USEPA Environmental-Protection-Agency; Public domain; https://commons.wikimedia.org/wiki/File:Aerial_View,_Acushnet_and_New_Bedford,_Mass._Upper_New_Bedford_Harbor_(5201417349).jpg. Images may be visually cropped or darkened through CSS; the supplied RobMac source and resized variants retain their CC BY-SA 3.0 terms. See CSV for details.
+- `assets/ernestina-at-sail-in-the-new-bedford-harbor-1b653be7-155d-451f-67f2-2c246a-148239395.jpg` — NPS; Public domain; https://commons.wikimedia.org/wiki/File:Ernestina_at_sail_in_the_New_Bedford_Harbor_(1b653be7-155d-451f-67f2-2c246a7bc791).jpg. Images may be visually cropped or darkened through CSS; the supplied RobMac source and resized variants retain their CC BY-SA 3.0 terms. See CSV for details.
+- `assets/line1353-flickr-noaa-photo-library-17942882.jpg` — Mr. William Folsom, NOAA, NMFS.; Public domain; https://commons.wikimedia.org/wiki/File:Line1353_-_Flickr_-_NOAA_Photo_Library.jpg. Images may be visually cropped or darkened through CSS; the supplied RobMac source and resized variants retain their CC BY-SA 3.0 terms. See CSV for details.
+- `assets/mauritz-de-haas-new-bedford-harbor-22713018.jpg` — Mauritz de Haas; Public domain; https://commons.wikimedia.org/wiki/File:Mauritz_de_Haas_new_bedford_harbor.jpg. Images may be visually cropped or darkened through CSS; the supplied RobMac source and resized variants retain their CC BY-SA 3.0 terms. See CSV for details.
+- `assets/hero-harbor-1200.webp` — RobMac; CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:NB-20081026_225.jpg. Images may be visually cropped or darkened through CSS; the supplied RobMac source and resized variants retain their CC BY-SA 3.0 terms. See CSV for details.
+- `assets/hero-harbor-1920.webp` — RobMac; CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:NB-20081026_225.jpg. Images may be visually cropped or darkened through CSS; the supplied RobMac source and resized variants retain their CC BY-SA 3.0 terms. See CSV for details.
+
+`assets/chart.svg`: original decorative vector art created for this build. Not an actual navigation chart.
